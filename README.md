@@ -1,4 +1,4 @@
-# Portafolio de Sinuhe Alvarez
+# Portafolio
 
 Sitio personal de una sola página, construido con Astro, TypeScript, Tailwind CSS 4 y una isla React para el interruptor de tema. El contenido se genera estáticamente y no requiere backend.
 
