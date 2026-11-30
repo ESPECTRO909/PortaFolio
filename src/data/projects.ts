@@ -97,6 +97,6 @@ export const clientProjects: Project[] = [
       "Integración de carrito de compras y proceso de pago mediante WhatsApp",
     ],
     tags: ["Astro 7", "React", "Tailwind CSS", "E-commerce", "WhatsApp"],
-    demoUrl: "https://e-commerce-vveloa.vercel.app/",
+    demoUrl: "https://ecommerce-veloa.vercel.app/",
   }
 ];
