@@ -4,7 +4,7 @@ export interface Project {
   description: string;
   highlights?: string[];
   tags: string[];
-  repoUrl: string;
+  repoUrl?: string;
   demoUrl?: string;
   image?: string;
 }
@@ -31,7 +31,23 @@ export const projects: Project[] = [
       "iText7",
       "MySQL",
     ],
-    repoUrl: "TODO: https://github.com/<usuario>/<repo>",
+    repoUrl: "",
+  },
+  {
+    title: "POSA · Punto de venta para refaccionarias",
+    category: "Aplicación web",
+    description:
+      "Sistema de punto de venta para refaccionarias y comercios generales. Ayuda a controlar el inventario, registrar ventas y administrar las tareas del negocio.",
+    highlights: [
+      "Administra varios negocios y adapta las funciones a una refaccionaria o un comercio general",
+      "Controla productos y existencias; busca refacciones por nombre, código o modelo de moto",
+      "Registra ventas, calcula el IVA y actualiza las existencias; evita vender productos que no hay",
+      "Agrega productos escaneando sus códigos con un lector o la cámara del dispositivo",
+      "Organiza clientes, proveedores, compras, cajas y turnos; consulta ventas y reportes por fechas",
+      "Imprime tickets con los datos del negocio y prepara el detalle de la venta para WhatsApp",
+      "Permite asignar accesos distintos a administradores, cajeros y vendedores",
+    ],
+    tags: ["React", "Java", "Spring Boot", "MySQL", "Punto de venta"],
   },
   {
     title: "Spring Boot JWT Auth Boilerplate",
@@ -68,21 +84,19 @@ export const clientProjects: Project[] = [
       "Solicitud de reservación enviada por WhatsApp, sin confirmación automática",
     ],
     tags: ["Astro 7", "React", "Tailwind CSS", "Español / Inglés", "WhatsApp"],
-    repoUrl: "https://github.com/ESPECTRO909/Hotel_Eden",
     demoUrl: "https://hotel-eden-six.vercel.app/",
   },
 
   {
-    title: "Dolled Up",
+    title: "E-Commerce Veloa",
     category: "Frontend",
     description:
-      "Tienda estática de maquillaje construida con Astro e islas interactivas de React. El catálogo vive en src/products/, los filtros de categorías en src/data/categories.ts, los datos generales en src/data/ y el carrito se mantiene en el navegador. Los pedidos se preparan localmente y se abren en WhatsApp; no hay backend ni cobros.",
+      "Tienda estática de maquillaje construida con Astro e islas interactivas de React. El carrito se mantiene en el navegador. Los pedidos se preparan localmente y se abren en WhatsApp; no hay backend ni cobros.",
     highlights: [
       "Desarrollo con Astro, React y Tailwind CSS",
       "Integración de carrito de compras y proceso de pago mediante WhatsApp",
     ],
     tags: ["Astro 7", "React", "Tailwind CSS", "E-commerce", "WhatsApp"],
-    repoUrl: "https://github.com/ESPECTRO909/E-Commerce-Dolled-Up",
-    demoUrl: "https://e-commerce-dolled-up.vercel.app/",
+    demoUrl: "https://e-commerce-vveloa.vercel.app/",
   }
 ];

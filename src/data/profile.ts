@@ -72,6 +72,7 @@ export const technologyGroups = [
       { name: "Spring Framework", icon: siSpring, url: "https://spring.io/projects/spring-framework" },
       { name: "JPA / Hibernate", icon: siHibernate, url: "https://hibernate.org/orm/" },
       { name: "React", icon: siReact, url: "https://react.dev/" },
+      { name: "Astro", icon: siAstro, url: "https://astro.build/" },
     ],
   },
   {
@@ -91,10 +92,10 @@ export const technologyGroups = [
       { name: "Visual Studio Code", icon: "code", url: "https://code.visualstudio.com/" },
       { name: "Maven", icon: siApachemaven, url: "https://maven.apache.org/" },
       { name: "Gradle", icon: siGradle, url: "https://gradle.org/" },
-      { name: "Astro", icon: siAstro, url: "https://astro.build/" },
       { name: "Vercel", icon: siVercel, url: "https://vercel.com/" },
       { name: "Node.js", icon: siNodedotjs, url: "https://nodejs.org/" },
       { name: "Postman", icon: siPostman, url: "https://www.postman.com/" },
+      {name: "Jira", icon: "jira", url: "https://www.atlassian.com/software/jira"},
     ],
   },
 ];
