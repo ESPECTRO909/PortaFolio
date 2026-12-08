@@ -2,6 +2,7 @@ import {
   siApachemaven,
   siAstro,
   siC,
+  siCloudflare,
   siCss,
   siDocker,
   siGit,
@@ -76,13 +77,14 @@ export const technologyGroups = [
     ],
   },
   {
-    title: "Frameworks",
+    title: "Frameworks & Entornos",
     items: [
       { name: "Spring Boot", icon: siSpringboot, url: "https://spring.io/projects/spring-boot" },
       { name: "Spring Framework", icon: siSpring, url: "https://spring.io/projects/spring-framework" },
       { name: "JPA / Hibernate", icon: siHibernate, url: "https://hibernate.org/orm/" },
       { name: "React", icon: siReact, url: "https://react.dev/" },
       { name: "Astro", icon: siAstro, url: "https://astro.build/" },
+      { name: "Node.js", icon: siNodedotjs, url: "https://nodejs.org/" },
     ],
   },
   {
@@ -94,8 +96,10 @@ export const technologyGroups = [
     ],
   },
   {
-    title: "Herramientas",
+    title: "Cloud & Herramientas",
     items: [
+      { name: "Cloudflare R2", icon: siCloudflare, url: "https://developers.cloudflare.com/r2/" },
+      { name: "AWS S3", icon: "database", url: "https://aws.amazon.com/s3/" },
       { name: "Git", icon: siGit, url: "https://git-scm.com/" },
       { name: "GitHub", icon: siGithub, url: "https://github.com/" },
       { name: "Docker", icon: siDocker, url: "https://www.docker.com/" },
@@ -103,7 +107,6 @@ export const technologyGroups = [
       { name: "Maven", icon: siApachemaven, url: "https://maven.apache.org/" },
       { name: "Gradle", icon: siGradle, url: "https://gradle.org/" },
       { name: "Vercel", icon: siVercel, url: "https://vercel.com/" },
-      { name: "Node.js", icon: siNodedotjs, url: "https://nodejs.org/" },
       { name: "Postman", icon: siPostman, url: "https://www.postman.com/" },
       {name: "Jira", icon: "jira", url: "https://www.atlassian.com/software/jira"},
     ],
