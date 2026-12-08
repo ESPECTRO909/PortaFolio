@@ -65,7 +65,7 @@ export const profile = {
 
 export const technologyGroups = [
   {
-    title: "Lenguajes",
+    title: "Lenguajes y web",
     items: [
       { name: "Java", icon: siOpenjdk, url: "https://dev.java/" },
       { name: "C", icon: siC, url: "https://en.cppreference.com/w/c/language.html" },
