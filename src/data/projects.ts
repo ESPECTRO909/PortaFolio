@@ -6,6 +6,8 @@ export interface Project {
   tags: string[];
   repoUrl?: string;
   demoUrl?: string;
+  demoLabel?: string;
+  siteUrl?: string;
   image?: string;
 }
 
@@ -48,6 +50,9 @@ export const projects: Project[] = [
       "Permite asignar accesos distintos a administradores, cajeros y vendedores",
     ],
     tags: ["React", "Java", "Spring Boot", "MySQL", "Punto de venta"],
+    demoUrl: "https://posa-frontend-orpin.vercel.app/login",
+    demoLabel: "Acceder al sistema",
+    siteUrl: "https://sitioweb-posa.vercel.app/",
   },
   {
     title: "Spring Boot JWT Auth Boilerplate",

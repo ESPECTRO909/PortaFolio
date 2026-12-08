@@ -7,6 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://sinuedev.vercel.app',
   integrations: [react()],
 
   vite: {

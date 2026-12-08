@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import { getImage } from "astro:assets";
 import { profile } from "../data/profile";
 
 interface Props {
@@ -9,8 +10,19 @@ interface Props {
 
 const {
   title = "Sinuhe Alvarez | Desarrollador Backend",
-  description = "Portafolio de Sinuhe Alvarez, desarrollador backend enfocado en Java, Spring Boot, APIs y seguridad.",
+  description = "Portafolio de Sinuhe Alvarez, desarrollador backend con enfoque en Java y Spring Boot, diseño de APIs seguras y aplicaciones empresariales.",
 } = Astro.props;
+
+const siteUrl = Astro.site ?? new URL("https://sinuedev.vercel.app");
+const pageUrl = new URL(Astro.url.pathname, siteUrl);
+const socialImage = await getImage({
+  src: profile.photo,
+  width: 1200,
+  height: 630,
+  fit: "cover",
+  format: "jpg",
+});
+const socialImageUrl = new URL(socialImage.src, siteUrl);
 ---
 
 <!doctype html>
@@ -22,15 +34,20 @@ const {
     <meta name="description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Sinuhe Alvarez | Portafolio" />
+    <meta property="og:url" content={pageUrl} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={profile.photo.src} />
+    <meta property="og:image" content={socialImageUrl} />
+    <meta property="og:image:secure_url" content={socialImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:alt" content={`Foto de ${profile.name}`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={profile.photo.src} />
+    <meta name="twitter:image" content={socialImageUrl} />
     <meta name="twitter:image:alt" content={`Foto de ${profile.name}`} />
+    <link rel="canonical" href={pageUrl} />
     <meta name="theme-color" content="#ecedef" />
     <link rel="icon" href={profile.photo.src} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
