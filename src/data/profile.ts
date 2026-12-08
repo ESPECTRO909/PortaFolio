@@ -30,7 +30,7 @@ export const profile = {
   location: "Morelia, Michoacán, México",
   photo: portrait,
   bio: [
-    { text: "Me llamo " },
+    { text: "Hola me llamo " },
     { text: "Sinuhe Alvarez", highlight: true },
     { text: ". Soy un apasionado por el desarrollo de software y el diseño de arquitecturas escalables, así como por la creación de soluciones empresariales y de negocio. Me especializo en " },
     { text: "backend", highlight: true },
