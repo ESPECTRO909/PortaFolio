@@ -11,9 +11,9 @@ import { services, technologyGroups } from "../data/profile";
 
     <div class="mt-10 grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
       <ul class="divide-y divide-line border-y border-line">
-        {services.map((service, index) => (
-          <li class="grid grid-cols-[2.5rem_1fr] gap-3 py-4 text-sm leading-6">
-            <span class="font-mono text-xs text-accent-text">0{index + 1}</span>
+        {services.map((service) => (
+          <li class="grid grid-cols-[0.75rem_1fr] gap-3 py-4 text-sm leading-6">
+            <span aria-hidden="true" class="mt-[0.625rem] h-1.5 w-1.5 rounded-full bg-accent-text"></span>
             <span>{service}</span>
           </li>
         ))}
