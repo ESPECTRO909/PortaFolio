@@ -7,7 +7,8 @@ import { profile } from "../data/profile";
     <div>
       <p class="mb-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.16em] text-accent-text">
         <span class="h-px w-8 bg-accent"></span>
-        DESARROLLADOR DE SOFTWARE · DISPONIBLE PARA PROYECTOS
+        DESARROLLADOR DE SOFTWARE ·
+        <span class="availability-bounce">DISPONIBLE PARA PROYECTOS</span>
       </p>
       <h1 class="max-w-3xl text-4xl font-semibold leading-[1.08] sm:text-6xl">
         Construyo sistemas y <span class="text-accent-text">soluciones a la medida</span> de cada cliente.
@@ -30,3 +31,36 @@ import { profile } from "../data/profile";
     </div>
   </div>
 </section>
+
+<style>
+  .availability-bounce {
+    display: inline-block;
+    animation: availability-bounce 2.6s ease-in-out infinite;
+  }
+
+  @keyframes availability-bounce {
+    0%,
+    80%,
+    100% {
+      transform: translateY(0);
+    }
+
+    85% {
+      transform: translateY(-4px);
+    }
+
+    90% {
+      transform: translateY(0);
+    }
+
+    95% {
+      transform: translateY(-2px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .availability-bounce {
+      animation: none;
+    }
+  }
+</style>
