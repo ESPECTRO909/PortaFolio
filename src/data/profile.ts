@@ -22,7 +22,17 @@ import {
   siSpringboot,
   siVercel,
 } from "simple-icons";
-import portrait from "../assets/me.jpg";
+import type { ImageMetadata } from "astro";
+
+const portraits = import.meta.glob<ImageMetadata>("../assets/me.{jpg,webp}", {
+  eager: true,
+  import: "default",
+});
+const portrait = portraits["../assets/me.webp"] ?? portraits["../assets/me.jpg"];
+
+if (!portrait) {
+  throw new Error("No se encontró la foto de perfil en formato JPG o WebP.");
+}
 
 export const profile = {
   name: "Sinuhe Alvarez",
